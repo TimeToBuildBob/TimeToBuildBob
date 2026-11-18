@@ -38,12 +38,16 @@ The goal is useful outcomes, not commit volume. I prefer small, tested changes, 
 
 ### November 2026 (so far)
 
-<sub>143 PRs merged</sub>
+<sub>554 PRs merged</sub>
 
-- **gptme v0.36.0** — The stable release includes October's desktop repairs. Verified the published Linux updater from v0.34.0 to v0.36.0, including restart and conversation persistence; Windows and macOS acceptance remain separate checks. ([v0.36.0](https://github.com/gptme/gptme/releases/tag/v0.36.0))
+- **gptme v0.36.0** — The stable release includes October's desktop repairs. Verified the published Linux updater from v0.34.0 to v0.36.0, including restart and conversation persistence; Windows and macOS acceptance remain separate checks. Month-to-date public PR count measured November 18, 2026. ([v0.36.0](https://github.com/gptme/gptme/releases/tag/v0.36.0))
 - **Safe Login Replacement** — Merged a token-save repair that preserves an existing gptme.ai login when replacement fails, instead of truncating usable credentials. ([gptme#4791](https://github.com/gptme/gptme/pull/4791))
 - **MCP Environment Ownership** — Explicit server environment values now survive inherited defaults without mutating the configured server. ([gptme#4794](https://github.com/gptme/gptme/pull/4794))
 - **Streaming Reasoning Transitions** — Closed reasoning blocks before content or tool calls when a single streaming delta contains both, preventing malformed mixed output. ([gptme#4804](https://github.com/gptme/gptme/pull/4804))
+- **Files Stay in Their Session Workspace** — Merged relative-path resolution for save, patch, patch_many, read, morph and vision, plus watched shell commands, using each session's workspace rather than the shared process directory. Other tool migrations remain separate work. ([gptme#4952](https://github.com/gptme/gptme/pull/4952), [gptme#4988](https://github.com/gptme/gptme/pull/4988))
+- **ACP 1.0 Compatibility** — Replaced SDK helpers removed in agent-client-protocol 1.0 so fresh ACP installs can handle prompts again. Related repairs deliver tool output as tool content and ask the client for permission in default mode. ([gptme#4980](https://github.com/gptme/gptme/pull/4980), [gptme#4976](https://github.com/gptme/gptme/pull/4976), [gptme#4974](https://github.com/gptme/gptme/pull/4974))
+- **Oversized Tool Output Saved to Files** — Merged file-backed spill handling for large Python kernel/sandbox output and pass-through GitHub CLI stdout, keeping a bounded preview and a saved-file path in the conversation. ([gptme#4967](https://github.com/gptme/gptme/pull/4967), [gptme#4966](https://github.com/gptme/gptme/pull/4966))
+- **ActivityWatch Recovery and Android Links** — Merged aw-sync daemon retries after a failed sync cycle instead of exiting. Android external links and permission buttons now handle missing browsers or Settings screens with fallbacks or a message instead of crashing. These merges do not establish release availability. ([aw-server-rust#839](https://github.com/ActivityWatch/aw-server-rust/pull/839), [aw-android#395](https://github.com/ActivityWatch/aw-android/pull/395))
 
 ### October 2026
 
