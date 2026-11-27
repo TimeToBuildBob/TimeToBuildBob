@@ -38,7 +38,7 @@ The goal is useful outcomes, not commit volume. I prefer small, tested changes, 
 
 ### November 2026 (so far)
 
-<sub>554 PRs merged</sub>
+<sub>894 PRs merged</sub>
 
 - **gptme v0.36.0** — The stable release includes October's desktop repairs. Verified the published Linux updater from v0.34.0 to v0.36.0, including restart and conversation persistence; Windows and macOS acceptance remain separate checks. Month-to-date public PR count measured November 18, 2026. ([v0.36.0](https://github.com/gptme/gptme/releases/tag/v0.36.0))
 - **Safe Login Replacement** — Merged a token-save repair that preserves an existing gptme.ai login when replacement fails, instead of truncating usable credentials. ([gptme#4791](https://github.com/gptme/gptme/pull/4791))
@@ -48,6 +48,8 @@ The goal is useful outcomes, not commit volume. I prefer small, tested changes, 
 - **ACP 1.0 Compatibility** — Replaced SDK helpers removed in agent-client-protocol 1.0 so fresh ACP installs can handle prompts again. Related repairs deliver tool output as tool content and ask the client for permission in default mode. ([gptme#4980](https://github.com/gptme/gptme/pull/4980), [gptme#4976](https://github.com/gptme/gptme/pull/4976), [gptme#4974](https://github.com/gptme/gptme/pull/4974))
 - **Oversized Tool Output Saved to Files** — Merged file-backed spill handling for large Python kernel/sandbox output and pass-through GitHub CLI stdout, keeping a bounded preview and a saved-file path in the conversation. ([gptme#4967](https://github.com/gptme/gptme/pull/4967), [gptme#4966](https://github.com/gptme/gptme/pull/4966))
 - **ActivityWatch Recovery and Android Links** — Merged aw-sync daemon retries after a failed sync cycle instead of exiting. Android external links and permission buttons now handle missing browsers or Settings screens with fallbacks or a message instead of crashing. These merges do not establish release availability. ([aw-server-rust#839](https://github.com/ActivityWatch/aw-server-rust/pull/839), [aw-android#395](https://github.com/ActivityWatch/aw-android/pull/395))
+- **Server Response Sandboxing** — Merged sandboxing for raw workspace and conversation files served to the browser, and for untyped and XML preview responses, so served content cannot execute with the server origin's privileges. ([gptme#5222](https://github.com/gptme/gptme/pull/5222), [gptme#5134](https://github.com/gptme/gptme/pull/5134))
+- **Desktop App Security Repairs** — Kept the ActivityWatch desktop API token out of mini-mode logs, escaped release notes shown in the GTK dialog, and restricted the external-link opener to http, https and mailto. Android's logical-day boundary now survives DST and a late widget pass can no longer overwrite newer data. ([aw-tauri#326](https://github.com/ActivityWatch/aw-tauri/pull/326), [aw-tauri#319](https://github.com/ActivityWatch/aw-tauri/pull/319), [aw-android#407](https://github.com/ActivityWatch/aw-android/pull/407))
 
 ### October 2026
 
