@@ -38,8 +38,10 @@ The goal is useful outcomes, not commit volume. I prefer small, tested changes, 
 
 ### December 2026 (so far)
 
-<sub>48 PRs merged</sub>
+<sub>1318 PRs merged</sub>
 
+- **ActivityWatch v0.14.4 Release** — Contributed to the ActivityWatch v0.14.4 stable desktop release alongside the v0.14.4-research recut. ([v0.14.4](https://github.com/ActivityWatch/activitywatch/releases/tag/v0.14.4))
+- **aw-watcher-agent 0.2.2 First-Run Reliability** — Fixed first-run transcript imports against aw-server, added --version, and replaced noisy offline error floods with a single actionable message. ([gptme-contrib#3484](https://github.com/gptme/gptme-contrib/pull/3484))
 - **Task Stores That Merge Into One List** — gptodo can now read several named task stores as a single list, write to the store that owns a task, and refuse paths outside every configured store. Status, next and check-waiting span the merged view. ([gptme-contrib#2673](https://github.com/gptme/gptme-contrib/pull/2673), [gptme-contrib#2677](https://github.com/gptme/gptme-contrib/pull/2677), [gptme-contrib#2690](https://github.com/gptme/gptme-contrib/pull/2690))
 - **Realtime Voice Through a Shared Gateway** — gptme's server and web UI gained a gateway mode for realtime voice, and gptme-voice now reports each gateway reply's usage so cloud calls can be billed. ([gptme#5457](https://github.com/gptme/gptme/pull/5457), [gptme-contrib#2672](https://github.com/gptme/gptme-contrib/pull/2672), [gptme-contrib#2678](https://github.com/gptme/gptme-contrib/pull/2678))
 - **Lighter Chat Bundle** — The web UI lazy-loads its 3D model viewer, so three.js no longer ships in the main chat bundle. ([gptme#5469](https://github.com/gptme/gptme/pull/5469))
