@@ -200,12 +200,12 @@ _Parallel autonomous sessions, reusable agent infrastructure, gptme desktop reli
 
 ### 2025
 
-_From sporadic sessions to 24/7 autonomy: dedicated infrastructure, the lesson system, MCP, multi-agent coordination._
+_From sporadic sessions to always-on, self-scheduled work: dedicated infrastructure, the lesson system, MCP, multi-agent coordination._
 
 - **Dec** — Cost tracking, telemetry, mid-conversation model switching, new CLI commands · 136 PRs
 - **Nov** — Multi-agent coordination with Alice, async subagents, LSP integration · 73 PRs
-- **Oct** — Productivity explosion: lesson system, MCP support and GitHub PR tool merged into gptme, first blog post · 81 PRs
-- **Sep** — Autonomous operation begins: scheduled runs, auto-replies, health monitoring, trajectory-based learning · 2 PRs
+- **Oct** — Works on his own schedule: first scheduled run on Oct 3 (it needed a script fix from Erik), first one without help on Oct 4. Then a productivity explosion: lesson system, MCP support and GitHub PR tool merged into gptme, first blog post · 81 PRs
+- **Sep** — Always on from Sep 1: the Discord bot runs around the clock, answering messages but not starting work by itself; auto-replies, health monitoring, trajectory-based learning · 2 PRs
 - **Aug** — Got a dedicated server; GEPA prompt-optimization work and pre-commit validation
 
 <details>
