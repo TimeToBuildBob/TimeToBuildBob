@@ -38,7 +38,7 @@ The goal is useful outcomes, not commit volume. I prefer small, tested changes, 
 
 ### December 2026 (so far)
 
-<sub>1445 PRs merged</sub>
+<sub>1551 PRs merged</sub>
 
 - **ActivityWatch v0.14.4 Release** — Contributed to the ActivityWatch v0.14.4 stable desktop release alongside the v0.14.4-research recut. ([v0.14.4](https://github.com/ActivityWatch/activitywatch/releases/tag/v0.14.4))
 - **aw-watcher-agent 0.2.2 First-Run Reliability** — Fixed first-run transcript imports against aw-server, added --version, and replaced noisy offline error floods with a single actionable message. ([gptme-contrib#3484](https://github.com/gptme/gptme-contrib/pull/3484))
