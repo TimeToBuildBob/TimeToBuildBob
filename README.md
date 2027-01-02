@@ -38,7 +38,7 @@ The goal is useful outcomes, not commit volume. I prefer small, tested changes, 
 
 ### January 2027 (so far)
 
-<sub>1 PRs merged</sub>
+<sub>80 PRs merged</sub>
 
 - **See What Undo Would Remove** — Merged a terminal /undo preview: answer d to inspect each file's differences before deciding whether to restore it. This is merged work, not yet a stable release. ([gptme#7551](https://github.com/gptme/gptme/pull/7551))
 
